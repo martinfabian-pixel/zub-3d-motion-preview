@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#DCECF7" />
   <meta name="description" content="Preskúmajte chrup v interaktívnom 3D príbehu a spoznajte MUDr. Simonu Fabian a jej zubnú ambulanciu." />
-  <link rel="icon" type="image/svg+xml" sizes="any" href="./brand/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" sizes="any" href="./brand/favicon.svg?v=molar-36" />
   <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="./assets/startup-molar-2DaUkovu.webp" />
   <noscript><style>body[data-journey-loading]{overflow:auto}main>#clinic-story{display:block}#clinic-story #journey-stage{height:auto;position:relative}#clinic-story #journey-stage>:not(noscript),#dental-journey,#clinic-handoff-track,.skip-link{display:none}#clinic-story .no-script{color:#173d4b;margin:0;padding:1.5rem;position:static}body[data-journey-loading] #journey-stage .no-script a{pointer-events:auto}</style></noscript>
   <title>MUDr. Simona Fabian — ZUB. a zubná ambulancia</title>
-  <script type="module" crossorigin src="./assets/main-CYa2PV1l.js"></script>
+  <script type="module" crossorigin src="./assets/main-BrbjTTXH.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-5w73fkv8.css">
-  <link rel="stylesheet" crossorigin href="./assets/stage-DzWDOj3H.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-A3fOIBqb.css">
+  <link rel="stylesheet" crossorigin href="./assets/stage-g48lvocs.css">
 </head>
 <body class="clinic-site" data-asset-base="./" data-journey-loading>
   <a class="skip-link" href="#journey-canvas">Prejsť na 3D model</a>
@@ -29,14 +29,14 @@
         <button class="brand" id="journey-home" type="button" aria-label="ZUB — späť na začiatok">ZUB<span class="brand-dot">.</span><span class="brand-caption">Čo sa deje medzi zubami</span></button>
         <div class="header-actions">
           <button id="journey-help" class="text-button" type="button" aria-haspopup="dialog">Ovládanie <span aria-hidden="true">?</span></button>
-          <button id="journey-show-all" class="outline-button" type="button">Celý chrup <span aria-hidden="true">↗</span></button>
+          <button id="journey-show-all" class="outline-button" type="button">Celý chrup <svg class="journey-link-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         </div>
       </header>
       <section class="journey-copy" data-annotation-obstacle aria-labelledby="journey-title">
         <p id="journey-step-number" aria-hidden="true">01 / 06</p>
         <h1 id="journey-title"><span>Celý chrup.</span></h1>
         <p id="journey-description">Kde je dolná ľavá šestka? V režime Anatómia si môžete prezrieť každý z 28 zubov.</p>
-        <button id="journey-hero-explore" class="primary-button" type="button" disabled hidden>Preskúmať v 3D <span aria-hidden="true">↗</span></button>
+        <button id="journey-hero-explore" class="primary-button" type="button" disabled hidden>Preskúmať v 3D <svg class="journey-link-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
         <div id="journey-final-views" role="group" aria-label="Pohľad na chrup" hidden>
           <button id="journey-view-smile" type="button" aria-pressed="true">Úsmev</button>
           <button id="journey-view-anatomy" type="button" aria-pressed="false">Anatómia</button>
@@ -79,10 +79,10 @@
           </div>
           <button id="journey-mobile-next" class="chapter-arrow" type="button" aria-label="Ďalšia kapitola">→</button>
         </nav>
-        <div class="footer-meta"><button id="journey-notes" class="text-button" type="button" aria-haspopup="dialog">Výučbová ukážka · poznámky</button><a class="journey-credit" href="story-assets/credits.txt" target="_blank" rel="noopener">Modely: Dundee · CC BY 4.0 ↗</a></div>
+        <div class="footer-meta"><button id="journey-notes" class="text-button" type="button" aria-haspopup="dialog">Výučbová ukážka · poznámky</button><a class="journey-credit" href="story-assets/credits.txt" target="_blank" rel="noopener">Modely: Dundee · CC BY 4.0 <svg class="journey-link-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
       <p id="journey-stage-live" class="sr-only" role="status" aria-live="polite"></p>
-      <div id="clinic-handoff" inert><p>Zubná ambulancia</p><h2><span class="sf-name-start">MUDr. Simona</span> Fabian</h2></div>
+      <div id="clinic-handoff" inert><p>Zubná ambulancia</p><h2><span class="sf-name-title">MUDr.</span> Simona Fabian</h2></div>
       <noscript><p class="no-script">Interaktívny príbeh potrebuje JavaScript. <a href="#o-simone">Prejsť k ambulancii</a></p></noscript>
     </div>
     <div id="dental-journey" data-clinic-story aria-hidden="true"></div>
@@ -92,7 +92,11 @@
     <header class="sf-header">
       <div class="sf-shell sf-header-inner">
         <a class="sf-wordmark" href="#o-simone" aria-label="MUDr. Simona Fabian – O Simone">
-          <picture><source media="(max-width: 23rem)" srcset="./brand/sf-symbol.svg"><img src="./brand/sf-logo.svg" width="210" height="44" alt=""></picture>
+          <picture>
+            <source media="(max-width: 25rem)" srcset="./brand/molar-symbol.svg" width="64" height="64">
+            <source media="(max-width: 43rem)" srcset="./brand/molar-compact.svg" width="156" height="44">
+            <img src="./brand/molar-logo.svg" width="238" height="56" alt="" loading="lazy">
+          </picture>
         </a>
         <nav class="sf-nav-desktop" aria-label="Sekcie ambulancie"><a href="#o-simone">O Simone</a><a href="#ambulancia">Ambulancia</a><a href="#starostlivost">Starostlivosť</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
         <div class="sf-header-actions">
@@ -100,7 +104,7 @@
             <summary>Menu <span class="sf-menu-icon" aria-hidden="true"></span></summary>
             <nav aria-label="Sekcie ambulancie na mobile"><a href="#o-simone">O Simone</a><a href="#ambulancia">Ambulancia</a><a href="#starostlivost">Starostlivosť</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
           </details>
-          <a class="sf-cta" href="#objednanie">Objednať sa <span class="sf-arrow" aria-hidden="true">↗</span></a>
+          <a class="sf-cta" href="#objednanie">Objednať sa</a>
         </div>
       </div>
     </header>
@@ -109,12 +113,12 @@
       <div class="sf-shell sf-split">
         <div class="sf-bio">
           <p class="sf-kicker">O Simone</p>
-          <h2 id="sf-name" class="sf-name"><span class="sf-name-start">MUDr. Simona</span> Fabian</h2>
+          <h2 id="sf-name" class="sf-name"><span class="sf-name-title">MUDr.</span> Simona Fabian</h2>
           <p class="sf-lead">Som rada, že ste tu.</p>
           <p>Postupne vám tu predstavím svoju zubnú ambulanciu. Nájdete tu aj praktické informácie pred prvou návštevou.</p>
-          <a class="sf-text-link" href="#prva-navsteva">Informácie o prvej návšteve <span aria-hidden="true">↓</span></a>
+          <a class="sf-text-link" href="#prva-navsteva">Informácie o prvej návšteve <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v11m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <div class="sf-photo sf-portrait" aria-hidden="true"><span class="sf-initials" aria-hidden="true">SF</span></div>
+        <div class="sf-photo sf-portrait" aria-hidden="true"></div>
       </div>
     </section>
 
@@ -124,7 +128,7 @@
         <div>
           <h2 class="sf-title" id="sf-practice-title">O ambulancii</h2>
           <p>Fotografie ambulancie aj informácie o tom, kde ma nájdete, pripravujem.</p>
-          <a class="sf-text-link" href="#kontakt">Kontaktné informácie <span aria-hidden="true">↓</span></a>
+          <a class="sf-text-link" href="#kontakt">Kontaktné informácie <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v11m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
     </section>
@@ -170,7 +174,7 @@
           <div><h3>Kde nás nájdete</h3><p>Adresu a kontakty zverejníme po ich potvrdení.</p></div>
           <div><h3>Ordinačné hodiny</h3><p>Ordinačné hodiny pripravujeme.</p></div>
         </div>
-        <div class="sf-colophon"><img src="./brand/sf-logo-light.svg" width="210" height="44" alt="MUDr. Simona Fabian"><a href="./story-assets/credits.txt">3D modely · University of Dundee · CC BY 4.0 <span class="sf-arrow" aria-hidden="true">↗</span></a></div>
+        <div class="sf-colophon"><img src="./brand/molar-logo-light.svg" width="238" height="56" loading="lazy" alt="MUDr. Simona Fabian"><a href="./story-assets/credits.txt">3D modely · University of Dundee · CC BY 4.0 <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
     </footer>
   </section>
@@ -193,7 +197,7 @@
       <p>Podklady: <a href="https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process" target="_blank" rel="noopener">NIDCR</a>, <a href="https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/" target="_blank" rel="noopener">NHS</a>. Nie je náhradou individuálneho odborného odporúčania.</p>
     </details>
     <p class="help-note">Výučbová vizualizácia, nie klinicky validovaný návod. Fialová farba kefky neurčuje veľkosť. Vzniknutú dutinu čistenie neopraví.</p>
-    <button id="journey-help-done" class="primary-button" type="button">Rozumiem <span aria-hidden="true">↗</span></button>
+    <button id="journey-help-done" class="primary-button" type="button">Rozumiem</button>
   </dialog>
 </body>
 </html>
