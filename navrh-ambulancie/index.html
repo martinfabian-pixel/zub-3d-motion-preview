@@ -9,15 +9,15 @@
   <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="./assets/startup-molar-2DaUkovu.webp" />
   <noscript><style>body[data-journey-loading]{overflow:auto}main>#clinic-story{display:block}#clinic-story #journey-stage{height:auto;position:relative}#clinic-story #journey-stage>:not(noscript),#dental-journey,#clinic-handoff-track,.skip-link{display:none}#clinic-story .no-script{color:#173d4b;margin:0;padding:1.5rem;position:static}body[data-journey-loading] #journey-stage .no-script a{pointer-events:auto}</style></noscript>
   <title>MUDr. Simona Fabian — ZUB. a zubná ambulancia</title>
-  <script type="module" crossorigin src="./assets/main-BCCHOJhO.js"></script>
+  <script type="module" crossorigin src="./assets/main-zjpCKAJL.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-B4851mpp.js">
-  <link rel="stylesheet" crossorigin href="./assets/preload-helper-g48lvocs.css">
-  <link rel="stylesheet" crossorigin href="./assets/main-D-XDsHPT.css">
+  <link rel="stylesheet" crossorigin href="./assets/main-CLBA1UKo.css">
+  <link rel="stylesheet" crossorigin href="./assets/stage-g48lvocs.css">
 </head>
 <body class="clinic-site" data-asset-base="./" data-journey-loading>
   <a class="skip-link" href="#journey-canvas">Prejsť na 3D model</a>
   <main>
+  <div class="clinic-backdrop" inert aria-hidden="true"></div>
   <section id="clinic-story" aria-label="Interaktívna prezentácia ľudského chrupu">
     <div id="journey-stage">
       <div id="journey-startup" role="status">
@@ -83,100 +83,82 @@
         <div class="footer-meta"><button id="journey-notes" class="text-button" type="button" aria-haspopup="dialog">Výučbová ukážka · poznámky</button><a class="journey-credit" href="story-assets/credits.txt" target="_blank" rel="noopener">Modely: Dundee · CC BY 4.0 <svg class="journey-link-icon" width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </div>
       <p id="journey-stage-live" class="sr-only" role="status" aria-live="polite"></p>
-      <div id="clinic-handoff" inert><p>Zubná ambulancia</p><h2><span class="sf-name-title">MUDr.</span> Simona Fabian</h2></div>
       <noscript><p class="no-script">Interaktívny príbeh potrebuje JavaScript. <a href="#o-simone">Prejsť k ambulancii</a></p></noscript>
     </div>
     <div id="dental-journey" data-clinic-story aria-hidden="true"></div>
     <div id="clinic-handoff-track" aria-hidden="true"></div>
   </section>
   <section id="ambulancia-web" aria-label="Zubná ambulancia">
-    <div class="clinic-backdrop" inert aria-hidden="true"></div>
-    <header class="sf-header">
-      <div class="sf-shell sf-header-inner">
-        <a class="sf-wordmark" href="#o-simone" aria-label="MUDr. Simona Fabian – O Simone">
-          <picture>
-            <source media="(max-width: 25rem)" srcset="./brand/molar-symbol.svg" width="64" height="64">
-            <source media="(max-width: 43rem)" srcset="./brand/molar-compact.svg" width="156" height="44">
-            <img src="./brand/molar-logo.svg" width="238" height="56" alt="" loading="lazy">
-          </picture>
-        </a>
-        <nav class="sf-nav-desktop" aria-label="Sekcie ambulancie"><a href="#o-simone">O Simone</a><a href="#ambulancia">Ambulancia</a><a href="#starostlivost">Starostlivosť</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
-        <div class="sf-header-actions">
-          <details class="sf-dropdown">
-            <summary>Menu <span class="sf-menu-icon" aria-hidden="true"></span></summary>
-            <nav aria-label="Sekcie ambulancie na mobile"><a href="#o-simone">O Simone</a><a href="#ambulancia">Ambulancia</a><a href="#starostlivost">Starostlivosť</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
-          </details>
-          <a class="sf-cta" href="#objednanie">Objednať sa</a>
-        </div>
-      </div>
-    </header>
-
     <section id="o-simone" tabindex="-1" class="sf-intro" aria-labelledby="sf-name">
-      <div class="sf-shell sf-split">
-        <div class="sf-bio">
-          <p class="sf-kicker">O Simone</p>
-          <h2 id="sf-name" class="sf-name"><span class="sf-name-title">MUDr.</span> Simona Fabian</h2>
-          <p class="sf-lead">Som rada, že ste tu.</p>
-          <p>Postupne vám tu predstavím svoju zubnú ambulanciu. Nájdete tu aj praktické informácie pred prvou návštevou.</p>
-          <a class="sf-text-link" href="#prva-navsteva">Informácie o prvej návšteve <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v11m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-        <div class="sf-photo sf-portrait" aria-hidden="true"></div>
+      <div class="sf-intro-content">
+        <p class="sf-signature"><img src="./brand/molar-symbol.svg" width="32" height="32" alt="" loading="lazy">Zubná ambulancia</p>
+        <h2 id="sf-name" class="sf-name"><span class="sf-name-title">MUDr.</span> Simona Fabian</h2>
+        <p class="sf-lead">Som rada, že ste tu.</p>
+        <header class="sf-header">
+          <div class="sf-header-actions">
+            <details class="sf-dropdown">
+              <summary>Obsah <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v11m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+              <nav aria-label="Sekcie ambulancie"><a href="#o-simone">O Simone</a><a href="#ambulancia">O ambulancii</a><a href="#starostlivost">Starostlivosť</a><a href="#prva-navsteva">Prvá návšteva</a><a href="#cennik">Cenník</a><a href="#kontakt">Kontakt</a></nav>
+            </details>
+            <a class="sf-cta" href="#objednanie">Objednať sa</a>
+          </div>
+        </header>
       </div>
     </section>
 
-    <section id="ambulancia" tabindex="-1" class="sf-practice" aria-labelledby="sf-practice-title">
-      <div class="sf-shell sf-split">
-        <div class="sf-photo sf-room" aria-hidden="true"><span class="sf-room-arch"></span></div>
-        <div>
-          <h2 class="sf-title" id="sf-practice-title">O ambulancii</h2>
-          <p>Fotografie ambulancie aj informácie o tom, kde ma nájdete, pripravujem.</p>
-          <a class="sf-text-link" href="#kontakt">Kontaktné informácie <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2v11m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
+    <section id="ambulancia" tabindex="-1" class="sf-practice sf-shell" aria-labelledby="sf-practice-title">
+      <div class="sf-section-copy">
+        <h2 class="sf-title" id="sf-practice-title">O ambulancii</h2>
+        <p>Pripravujem pre vás podrobnosti o starostlivosti, cenách aj o tom, ako bude prebiehať prvá návšteva.</p>
+      </div>
+      <div class="sf-topics">
+        <section class="sf-topic" id="starostlivost" tabindex="-1" aria-labelledby="sf-care-title">
+    <details class="sf-fold">
+      <summary><h3 id="sf-care-title">Starostlivosť</h3></summary>
+      <div class="sf-answer"><p>Prehľad starostlivosti pripravujeme.</p></div>
+    </details>
+  </section>
+        <section class="sf-topic" id="prva-navsteva" tabindex="-1" aria-labelledby="sf-first-visit-title">
+    <details class="sf-fold">
+      <summary><h3 id="sf-first-visit-title">Prvá návšteva</h3></summary>
+      <div class="sf-answer"><p>Praktické informácie o prvej návšteve pripravujeme.</p></div>
+    </details>
+  </section>
+        <section class="sf-topic" id="cennik" tabindex="-1" aria-labelledby="sf-prices-title">
+    <details class="sf-fold">
+      <summary><h3 id="sf-prices-title">Cenník</h3></summary>
+      <div class="sf-answer"><p>Cenník pripravujeme.</p></div>
+    </details>
+  </section>
+        <section class="sf-topic" id="otazky" tabindex="-1" aria-labelledby="sf-questions-title">
+    <details class="sf-fold">
+      <summary><h3 id="sf-questions-title">Časté otázky</h3></summary>
+      <div class="sf-answer"><div class="sf-question"><h4>Môžem sa už objednať cez web?</h4><p>Zatiaľ si môžete vyskúšať ukážku objednávania. Po jej dokončení vám termín nevznikne.</p></div><div class="sf-question"><h4>Kde nájdem ordinačné hodiny?</h4><p>Po ich potvrdení ich zverejníme v časti Kontakt.</p></div></div>
+    </details>
+  </section>
       </div>
     </section>
 
-    <div class="sf-shell sf-guide">
-      <section id="starostlivost" tabindex="-1" class="sf-detail" aria-labelledby="sf-care-title">
-        <h2 class="sf-title" id="sf-care-title">Starostlivosť</h2>
-        <div><p>Prehľad starostlivosti pripravujeme.</p></div>
-      </section>
-      <section id="prva-navsteva" tabindex="-1" class="sf-detail" aria-labelledby="sf-first-visit-title">
-        <h2 class="sf-title" id="sf-first-visit-title">Prvá návšteva</h2>
-        <div><p>Praktické informácie o prvej návšteve pripravujeme.</p>
-          
-          
-          
-        </div>
-      </section>
-      <section id="cennik" tabindex="-1" class="sf-detail" aria-labelledby="sf-prices-title">
-        <h2 class="sf-title" id="sf-prices-title">Cenník</h2>
-        <div><p>Cenník pripravujeme.</p></div>
-      </section>
-      <section id="otazky" tabindex="-1" class="sf-detail" aria-labelledby="sf-questions-title">
-        <h2 class="sf-title" id="sf-questions-title">Časté otázky</h2>
-        <div class="sf-faq"><details><summary>Môžem sa už objednať cez web?</summary><p>Zatiaľ si môžete vyskúšať ukážku objednávania. Po jej dokončení vám termín nevznikne.</p></details><details><summary>Kde nájdem ordinačné hodiny?</summary><p>Po ich potvrdení ich zverejníme v časti Kontakt.</p></details></div>
-      </section>
-    </div>
-
-    <section id="objednanie" tabindex="-1" class="sf-booking" aria-labelledby="sf-booking-title">
-      <div class="sf-shell sf-booking-inner">
-        <div class="sf-booking-heading">
-          <h2 class="sf-title" id="sf-booking-title">Objednať sa</h2>
-          <p data-booking-notice>Ukážka objednávania. Termín sa neodošle a rezervácia nevznikne.</p>
-        </div>
-        <div data-booking-demo></div>
-        <noscript><p>Na prejdenie ukážky zapnite JavaScript.</p></noscript>
+    <section id="objednanie" tabindex="-1" class="sf-booking sf-shell" aria-labelledby="sf-booking-title">
+      <div class="sf-section-copy">
+        <h2 class="sf-title" id="sf-booking-title">Objednať sa</h2>
+        <p data-booking-notice>Ukážka objednávania. Termín sa neodošle a rezervácia nevznikne.</p>
       </div>
+      <div data-booking-demo></div>
+      <noscript><p>Na prejdenie ukážky zapnite JavaScript.</p></noscript>
     </section>
 
-    <footer id="kontakt" tabindex="-1" class="sf-contact" aria-labelledby="sf-contact-title">
-      <div class="sf-shell">
+    <footer id="kontakt" tabindex="-1" class="sf-contact sf-shell" aria-labelledby="sf-contact-title">
+      <div class="sf-contact-body">
         <h2 class="sf-title" id="sf-contact-title">Kontakt</h2>
         <div class="sf-contact-grid">
-          <div><h3>Kde nás nájdete</h3><p>Adresu a kontakty zverejníme po ich potvrdení.</p></div>
+          <div><h3>Kde ma nájdete</h3><p>Adresu a kontakt zverejním po ich potvrdení.</p></div>
           <div><h3>Ordinačné hodiny</h3><p>Ordinačné hodiny pripravujeme.</p></div>
         </div>
-        <div class="sf-colophon"><img src="./brand/molar-logo-light.svg" width="238" height="56" loading="lazy" alt="MUDr. Simona Fabian"><a href="./story-assets/credits.txt">3D modely · University of Dundee · CC BY 4.0 <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+      </div>
+      <div class="sf-colophon">
+        <a class="sf-wordmark" href="#o-simone" aria-label="MUDr. Simona Fabian – O Simone"><img src="./brand/molar-logo.svg" width="238" height="56" loading="lazy" alt=""></a>
+        <a href="./story-assets/credits.txt">3D modely · University of Dundee · CC BY 4.0 <svg class="sf-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12l8-8M4 4h8v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </div>
     </footer>
   </section>
